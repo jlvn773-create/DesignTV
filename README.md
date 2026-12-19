@@ -1,51 +1,39 @@
 # DesignTV
 
-**Design your own Smart TV experience with AI-assisted tools.**
+**An AI-assisted platform for designing and developing personalized Smart TV launcher experiences.**
 
-DesignTV is an experimental project focused on creating and customizing Smart TV launcher and home-screen experiences with the help of AI agents.
+DesignTV connects interface design, AI-assisted planning, and platform-aware development in one organized workflow. Its purpose is to help users define the appearance, structure, and remote-control behavior of a TV home screen, then guide the development of an implementation for a confirmed target platform.
 
-> **Project status:** Early stage. The repository currently contains project documentation and a starter structure. Supported TV platforms, installation methods, and implementation details have not yet been established.
+DesignTV does not assume that every Smart TV allows its native launcher to be replaced. Compatibility and deployment capabilities must be researched and validated for each supported platform.
 
-## Vision
+## Project definition
 
-Make it easier to imagine, design, and eventually build a personalized TV interface: from the home screen and app layout to visual themes and navigation.
+The product scope, intended workflow, AI agent responsibilities, design principles, technical boundaries, and quality requirements are documented in the [Project Definition](docs/PROJECT_DEFINITION.md).
 
-## Project goals
+## Core direction
 
-- Explore customizable Smart TV home-screen and launcher designs.
-- Use AI agents to assist with ideation and design workflows.
-- Organize themes, interface assets, and documentation.
-- Investigate platform capabilities before claiming device compatibility.
+- Design personalized TV home-screen and launcher interfaces.
+- Coordinate AI agents for requirements, design, research, and implementation support.
+- Maintain consistent design systems and reusable interface components.
+- Prioritize large-screen readability and remote-control navigation.
+- Validate platform restrictions before making compatibility or installation claims.
+- Keep implementation, assets, and technical documentation organized.
 
 ## Repository structure
 
-```text
-DesignTV/
-├── assets/       # Design references, icons, and visual assets
-├── docs/         # Project notes and technical documentation
-├── src/          # Application source code (planned)
-├── .gitignore
-└── README.md
-```
+- `assets/` — visual resources and interface assets.
+- `docs/` — product definition and technical documentation.
+- `src/` — application source code.
+- `.gitignore` — local and sensitive-file exclusions.
 
-## Getting started
+## Project status
 
-There is no runnable application or installation package in this repository yet. The project is currently in its setup/documentation stage.
-
-## Compatibility and installation
-
-Compatibility with specific Smart TV brands, operating systems, and models has not been confirmed. Do not assume that a design prototype can be installed as a system launcher. Platform research and testing will be documented here as the project develops.
-
-## Contributing
-
-Ideas, design feedback, and technical discussion are welcome. Before contributing code, please check the current project structure and document any platform assumptions.
+**Definition and foundation stage.** This repository currently contains project documentation and its initial structure. A runnable application, confirmed Smart TV platform support, and a validated installation process have not yet been established.
 
 ## Security
 
-- Never commit passwords, API keys, access tokens, private certificates, or personal account information.
-- Keep local secrets in environment files that are excluded from version control.
-- Use `.env.example` only for placeholder variable names and non-secret examples.
+Do not commit passwords, API keys, access tokens, private certificates, personal account information, or device access credentials. Keep secrets outside version control. Public repository content is visible to everyone.
 
 ## License
 
-No license has been added yet. Unless a license is added, the repository's contents are not granted permission for reuse, modification, or redistribution.
+No license has been added. Until a license is provided, the repository does not grant permission to reuse, modify, or redistribute its contents.
