@@ -6,9 +6,10 @@ DesignTV connects interface design, AI-assisted planning, and platform-aware dev
 
 DesignTV does not assume that every Smart TV allows its native launcher to be replaced. Compatibility and deployment capabilities must be researched and validated for each supported platform.
 
-## Project definition
+## Project documentation
 
-The product scope, intended workflow, AI agent responsibilities, design principles, technical boundaries, and quality requirements are documented in the [Project Definition](docs/PROJECT_DEFINITION.md).
+- [Project Definition](docs/PROJECT_DEFINITION.md) — product scope, workflow, AI agent responsibilities, design principles, and technical boundaries.
+- [Compatibility and Test Record](docs/COMPATIBILITY.md) — documented device tests and their verification status.
 
 ## Core direction
 
@@ -22,17 +23,17 @@ The product scope, intended workflow, AI agent responsibilities, design principl
 ## Repository structure
 
 - `assets/` — visual resources and interface assets.
-- `docs/` — product definition and technical documentation.
+- `docs/` — product definition, compatibility records, and technical documentation.
 - `src/` — application source code.
 - `.gitignore` — local and sensitive-file exclusions.
 
 ## Project status
 
-**Definition and foundation stage.** This repository currently contains project documentation and its initial structure. A runnable application, confirmed Smart TV platform support, and a validated installation process have not yet been established.
+**Definition, foundation, and initial device-testing documentation.** A Hisense 4K Smart TV test has been reported by the project owner. The exact model, software version, procedure, and result have not yet been documented, so this does not establish confirmed compatibility. A runnable application and validated installation process have not yet been established.
 
 ## Security
 
-Do not commit passwords, API keys, access tokens, private certificates, personal account information, or device access credentials. Keep secrets outside version control. Public repository content is visible to everyone.
+Do not commit passwords, API keys, access tokens, private certificates, personal account information, serial numbers, or device access credentials. Keep secrets outside version control. Public repository content is visible to everyone.
 
 ## License
 
